@@ -1,0 +1,9 @@
+name: Arena
+version: 1.0
+main: fr.IooGoZ.Arena.Main
+
+
+commands:
+  arena:
+    description: Commande de base !
+    permissions: arena
